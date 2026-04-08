@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emergency-rescue-sim"
+version = "0.1.0"
+description = "急诊抢救室多维度资源联动仿真系统"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "simpy>=4.0.1",
+    "plotly>=5.18.0",
+    "streamlit>=1.28.0",
+    "click>=8.1.7",
+    "pandas>=2.1.0",
+    "numpy>=1.26.0",
+    "faker>=22.0.0",
+    "openpyxl>=3.1.2",
+    "pyyaml>=6.0.1",
+]
+
+[project.scripts]
+emergency-rescue-sim = "emergency_rescue_sim.cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/example/emergency-rescue-sim"
